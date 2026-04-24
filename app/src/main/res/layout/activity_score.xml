@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/images">
+
+    <TextView
+        android:id="@+id/scoreText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Score"
+        android:textSize="40dp"
+        android:textStyle="bold"
+        android:textColor="#0000A0"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/finalFeedback"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text=""
+        android:textSize="24dp" />
+
+    <Button
+        android:id="@+id/reviewButton"
+        android:layout_width="154dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="40dp"
+        android:background="#ADD8E6"
+        android:text="Review Facts"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/exitButton"
+        android:layout_width="118dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="15dp"
+        android:background="#FF0000"
+        android:text="Exit"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
